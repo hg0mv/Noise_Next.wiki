@@ -2,8 +2,11 @@
 
 | Problem | What to do |
 |---|---|
-| The port cannot be opened | Check `port=` in the settings file. Windows: use the **Enhanced** COM port. Linux: add your user to the `dialout` group and log in again. Close other programs that use the CAT port (WSJT-X, flrig, loggers). |
-| No answer from the radio | `baud=` must match menu 05-06 CAT RATE. Check that the cable is the USB cable to the radio and that the radio is on. |
+| The port cannot be opened | Check the port in **Settings**. Windows: use the **Enhanced** COM port. Linux: add your user to the `dialout` group and log in again. Close other programs that use the CAT port (WSJT-X, flrig, loggers). |
+| No answer from the radio | The CAT rate in **Settings** must match menu 05-06 CAT RATE. Check that the cable is the USB cable to the radio and that the radio is on. |
+| "Connection lost" while logging | The radio stopped answering. Noise Next retries every 10 seconds and continues by itself. If it never comes back: check the cable and the power; on Linux use a `/dev/serial/by-id/...` port, because `/dev/ttyUSB0` may become `/dev/ttyUSB1` after a USB reset. |
+| No ports in the Settings list | Linux: is the radio connected and on? Windows: install the CP210x driver. You can also type the port name. |
+| Settings cannot be opened | Stop logging first. |
 | The COM ports do not appear (Windows) | Install the Silicon Labs CP210x driver. |
 | All values are the same or very low | The antenna is not connected, the attenuator is on, or `preamp`/`att` is set to `keep` with unusual radio settings. |
 | A channel shows high values all the time | A station is on that frequency. Choose a quieter one (see [[Choosing Channels]]). |

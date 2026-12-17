@@ -7,14 +7,8 @@ Noise Next needs no installation and no extra libraries. Download the package fo
 1. Unzip `noisenext-<version>-windows-x64.zip` into any folder.
 2. Connect the FT-891 by USB. In **Device Manager → Ports (COM & LPT)** two *Silicon Labs CP210x* ports appear. The **Enhanced COM Port** is the CAT port; note its number (for example `COM3`).
    If the ports are missing, install the CP210x driver from Yaesu or Silicon Labs.
-3. Start `noisenext.exe` once and close it. This creates the settings file `%APPDATA%\noisenext\noisenext.conf`.
-4. Open the settings file in Notepad and set:
-   ```
-   port=COM3
-   baud=38400
-   ```
-   `baud` must match the radio's menu **05-06 CAT RATE**.
-5. Start the program again.
+3. Start `noisenext.exe` and press **Settings** (**S**).
+4. Pick the port whose name contains **Enhanced COM Port**, set the **CAT rate** to the radio's menu **05-06 CAT RATE** and press **Save**. The settings are stored in `%APPDATA%\noisenext\noisenext.conf`.
 
 Windows SmartScreen may warn on the first start because the program is not signed: click **More info → Run anyway**.
 
@@ -27,8 +21,8 @@ cd noisenext-<version>-linux-x86_64
 ./noisenext
 ```
 
+- Pick the port in **Settings** (**S**). The FT-891 appears twice under `/dev/serial/by-id/`: the CAT (Enhanced) port is the one ending in `if00-port0`. These names do not change when you plug the radio into another USB socket, which also helps the automatic reconnect.
 - The settings file is `~/.config/noisenext/noisenext.conf`.
-- The FT-891's Enhanced port is usually `/dev/ttyUSB0`.
 - Your user must be in the `dialout` group to use the serial port:
   ```
   sudo usermod -aG dialout $USER
@@ -42,7 +36,7 @@ Menu **05-06 CAT RATE** must be the same as `baud=` in the settings file (the de
 ## Building from source
 
 ```
-sudo apt install build-essential libx11-dev       # Linux
+sudo apt install build-essential libx11-dev libxft-dev   # Linux
 make
 
 sudo apt install mingw-w64 zip                    # Windows, cross-compiled on Ubuntu

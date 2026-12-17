@@ -30,13 +30,23 @@ dBm = `db_rel_s9` − 73.
 
 ## events_YYYYMMDD.csv
 
-Markers and alarms:
+Markers, alarms and connection events:
 
 ```
 utc,epoch,number,automatic,text
+2026-12-17T19:42:10Z,1797536530,3,0,fridge switched off
+2026-12-17T21:05:33Z,1797541533,0,2,Connection lost
+2026-12-17T21:06:13Z,1797541573,0,3,Connection restored
 ```
 
-`automatic` is `1` for an alarm and `0` for a marker you placed with **M**.
+| `automatic` | Meaning |
+|---|---|
+| `0` | a marker you placed with **M**; `number` is its number, `text` what you typed (or `M3` without text) |
+| `1` | alarm |
+| `2` | connection to the radio lost |
+| `3` | connection restored |
+
+The text is the last column and may contain commas. Files from 0.1-beta use only `0` and `1` and are read without change.
 
 ## Working with the files
 

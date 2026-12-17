@@ -4,7 +4,7 @@ Noise Next does not tell you *what* the noise source is, but it shows *when* and
 
 ## 1. Record a normal day
 
-Let Noise Next run for at least 24 hours (better a few days) with the default channels. This gives you the baseline: what is normal at your station.
+Let Noise Next run for at least 24 hours (better a few days) with the default channels. This gives you the baseline: what is normal at your station. After a week, the **daily profile** (**V**) shows the typical noise of each hour of the day: a bright block in the same columns on many bands is a source with a daily schedule.
 
 ## 2. Read the pattern
 
@@ -21,8 +21,8 @@ Let Noise Next run for at least 24 hours (better a few days) with the default ch
 
 1. Enable **one channel**, on the band where the noise is worst, and set `interval_s=2` (see [[Choosing Channels]]).
 2. Start logging.
-3. Switch off the fuses or devices one by one. Press **M** after each change.
-4. When the line drops, the last marker shows the culprit.
+3. Switch off the fuses or devices one by one. Press **M** after each change and type what you did (*fuse 3 off*, *TV off*).
+4. When the line drops, the last marker shows the culprit. Click it: the box shows the median noise before and after it and the difference in dB, so even a small change is clear. With a short cycle a few minutes after the marker are enough.
 
 Running the radio on a battery during this test helps: then the whole house can be switched off, too.
 

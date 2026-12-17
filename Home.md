@@ -6,7 +6,7 @@ Noise Next steps through a list of quiet frequencies, one per band, reads the ra
 
 **The program only receives. It never transmits.**
 
-![Timeline view](https://github.com/hg0mv/noisenext/blob/main/docs/screenshot-timeline.png?raw=true)
+![Timeline view](https://github.com/hg0mv/Noise_Next/blob/main/docs/screenshot-timeline.png?raw=true)
 
 ## Where to start
 
@@ -28,8 +28,11 @@ Noise Next steps through a list of quiet frequencies, one per band, reads the ra
 - Up to 16 channels in a cycle (default: one quiet frequency on every band 160–6 m)
 - Noise floor = a low percentile of several readings, so a station that happens to transmit does not spoil the value
 - Timeline and heatmap views for 1 hour, 6 hours, 24 hours or 7 days
+- Daily profile: the noise of every channel by hour of the day, over the last 7 or 14 days
 - 24-hour baseline per channel and an alarm when the noise rises above it
-- Markers: press **M** when you switch something on or off
+- Markers with text: press **M** when you switch something on or off, and compare the noise before and after
+- Automatic reconnect when the radio stops answering
+- Settings window with a serial port list and a channel editor
 - Daily CSV files; the last 14 days are loaded back at start-up
 - Receiver settings are fixed while measuring and restored afterwards
 - English and Hungarian interface

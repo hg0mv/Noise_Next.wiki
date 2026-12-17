@@ -28,6 +28,8 @@ While logging, Noise Next sets the receiver the same way for every measurement:
 
 `keep` leaves the radio's own setting. The FT-891 stores these settings per band; at **Stop**, when the window closes or after an error, the original frequency, mode, preamp, attenuator, noise blanker, NR and AGC of every band that was touched are restored.
 
+If the radio stops answering while logging, Noise Next keeps these saved settings, reopens the port every 10 seconds and continues when the radio answers again (see [[Using Noise Next]]).
+
 ## S-meter values
 
 The FT-891 reports its S-meter as a raw value from 0 to 255. Noise Next converts it to dB relative to S9 and to dBm (S9 = −73 dBm) with an estimated table. See [[S-Meter Calibration]].
